@@ -6,7 +6,7 @@ import { requestImage, cancelImage, type ImgState } from './images'
 import { bigTextButton } from './bigtext'
 
 const params = new URLSearchParams(location.search)
-let lang: Lang = (localStorage.getItem('u74pt-lang') as Lang) || 'ja'
+let lang: Lang = (localStorage.getItem('u74pt-lang') as Lang) || 'en'
 if (params.get('lang') === 'en' || params.get('lang') === 'ja') lang = params.get('lang') as Lang
 let tasks: Task[] = []
 const imgs = new Map<string, { s: ImgState; url?: string }>()
